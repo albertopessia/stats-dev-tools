@@ -1,0 +1,121 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+docs/
+LICENSE
+
+# Docker-related
+Dockerfile*
+docker-compose*
+.docker/
+
+# Node / JS
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Build artifacts
+dist/
+build/
+out/
+target/
+
+# IDE / editor
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.cab
+*.msi
+*.msm
+*.msp
+
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Compiled code
+*.a
+*.bin
+*.class
+*.com
+*.dll
+*.do
+*.dylib
+*.dSYM
+*.exe
+*.mod
+*.o
+*.obj
+*.so
+
+# Logs and coverage
+*~
+\#*\#
+.\#*
+*.bak
+*.log
+*.swp
+logs/
+coverage/
+*.lcov
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+
+# Test files
+**/test/
+**/tests/
+**/__tests__/
+*.test.*
+*.spec.*
+
+# Temp files
+tmp/
+temp/
+*.tmp
